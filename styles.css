@@ -36,14 +36,20 @@ body {
     display: flex;
     padding: 20px 30px;
     align-items: center;
-    gap: 10px;
+    gap: 25px;
+    height: 100%;
+    background-color: rgb(186, 186, 186);
 }
 
 .left-content-container {
     display: flex;
     flex-flow: column wrap;
+    background-color: white;
     flex: 2;
-    gap: 12px;
+    gap: 18px;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid gold;
 }
 
 .left-content-container h1 {
@@ -61,6 +67,10 @@ body {
     padding: 8px 16px;
     font-size: 14px;
     align-self: flex-start;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 12px;
+    border: 2px solid gold;
 }
 
 .image {
@@ -71,7 +81,8 @@ body {
 }
 
 .image img {
-    width: 400px;
+    width: 550px;
     height: 300px;
     object-fit: cover;
+    clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
 }
