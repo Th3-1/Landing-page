@@ -8,9 +8,14 @@ body {
 
 .header {
     display: flex;
-    background-color: grey;
-    padding: 10px;
+    background-color: rgb(27, 27, 27);
+    padding: 10px 30px;
     align-items: center;
+}
+
+.header h1 {
+    font-size: 40px;
+    color: gold;
 }
 
 .header-links {
@@ -22,3 +27,51 @@ body {
     flex-wrap: wrap;
 }
 
+.header-links a {
+    text-decoration: none;
+    color: gold;
+}
+
+.section-1 {
+    display: flex;
+    padding: 20px 30px;
+    align-items: center;
+    gap: 10px;
+}
+
+.left-content-container {
+    display: flex;
+    flex-flow: column wrap;
+    flex: 2;
+    gap: 12px;
+}
+
+.left-content-container h1 {
+    margin: 0px;
+    font-size: 35px;
+}
+
+.left-content-container div {
+    font-size: 16px;
+    width: 80%;
+}
+
+.left-content-container button {
+    margin: 0;
+    padding: 8px 16px;
+    font-size: 14px;
+    align-self: flex-start;
+}
+
+.image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
