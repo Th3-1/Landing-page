@@ -2,8 +2,23 @@
 
 body {
     font-family: 'Mozilla Headline', sans-serif;
-    margin: 5px;
-    padding: 10px;
     min-height: 100vh;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    background-color: grey;
+    padding: 10px;
+    align-items: center;
+}
+
+.header-links {
+    list-style: none;
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    flex-wrap: wrap;
 }
 
