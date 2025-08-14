@@ -1,5 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap');
 
+
+/* this is for the first section */
+/*  */
+/*  */
+
+
 body {
     font-family: 'Mozilla Headline', sans-serif;
     min-height: 100vh;
@@ -86,3 +92,10 @@ body {
     height: 300px;
     object-fit: cover;
 }
+
+/* end of first section !!! */
+/*  */
+/*  */
+
+
+/* this is for second section */

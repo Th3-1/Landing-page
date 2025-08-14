@@ -10,3 +10,6 @@ beverly-hills = Westside Estate Agency at https://www.realtor.com/realestateandh
 
 greece-house = Von Poll Greece at https://www.jamesedition.com/real_estate/corfu-greece/azure-grace-15937073
 
+sydney-house = Veronica Allen at https://www.jamesedition.com/real_estate/avalon-beach-australia/riverview-house-15896476
+
+ibiza-house = Baazar estate at https://www.jamesedition.com/real_estate/es-cubells-spain/a-brand-new-elegant-villa-set-in-extensive-beautiful-grounds-this-property-has-been-spectacularly-a-15715336
