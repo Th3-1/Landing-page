@@ -174,9 +174,62 @@ body {
 
 .section-3 .quote {
     margin-bottom: 0px;
+    font-style: italic;
 }
 
 /* end of section 3  */
 
 /* start of section 4 */
 
+.section-4 {
+    background-color: white;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-4 .card {
+    background-color: rgb(161, 161, 161);
+    border: 5px solid rgb(255, 223, 42);
+    color: rgb(255, 255, 255);
+    width: 60vw;
+    border-radius: 18px;
+    padding: 25px 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card .left h4 {
+    font-size: 24px;
+    margin-bottom: 0px;
+}
+
+.card .left p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.card button {
+    background-color: rgb(161, 161, 161);
+    padding: 12px 28px;
+    font-size: 18px;
+    border: 2px solid rgb(255, 223, 42);
+    border-radius: 12px;
+    color: white;
+    font-weight: 700;
+}
+
+/* end of section 4  */
+
+/* start of section 5 */
+
+.section-5 {
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(161,161,161);
+    font-style: italic;
+}
+
+/* end */
